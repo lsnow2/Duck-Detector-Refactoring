@@ -21,6 +21,7 @@ class DuckStyleTest {
         for (sdk in listOf(29, 31, 36)) {
             assertEquals(UiMode.Miuix, resolveDuckStyle("miuix", sdk))
             assertEquals(UiMode.Material, resolveDuckStyle("material", sdk))
+            assertEquals(UiMode.Fluent, resolveDuckStyle("fluent", sdk))
             availableDuckStyles(sdk).forEach { assertEquals(it, resolveDuckStyle(it.value, sdk)) }
         }
     }

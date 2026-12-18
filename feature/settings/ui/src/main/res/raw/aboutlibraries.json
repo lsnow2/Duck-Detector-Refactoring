@@ -2501,6 +2501,14 @@
       "funding": []
     },
     {
+      "uniqueId": "io.github.compose-fluent:fluent-android",
+      "name": "Compose Fluent UI",
+      "artifactVersion": "0.2.0-SNAPSHOT",
+      "website": "https://github.com/compose-fluent/compose-fluent-ui",
+      "developers": [{"name": "Yaco"}, {"name": "Sanlorng"}],
+      "licenses": ["Apache-2.0"]
+    },
+    {
       "uniqueId": "io.github.kyant0:capsule",
       "name": "Capsule",
       "artifactVersion": "2.1.3",
